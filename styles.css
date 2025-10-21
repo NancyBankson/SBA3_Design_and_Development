@@ -1,0 +1,21 @@
+/* .card {
+   max-width: 620px;
+} */
+ #top-logo {
+    max-width: 100px;
+ }
+ #computer-image {
+    max-width: 620px;
+ }
+ #devices-image {
+    max-width: 700px;
+ }
+ .icon {
+    max-width: 32px;
+ }
+ .logo-company {
+    max-width: 150px;
+ }
+ #bottom-logo {
+    max-width: 32px;
+ }
