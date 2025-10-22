@@ -1,16 +1,9 @@
-/* .card {
-   max-width: 620px;
-} */
  #top-logo {
     max-width: 100px;
  }
  #computer-image {
-    max-width: 800px;
     position: absolute;
-    margin-left: -450px;
- }
- #devices-image {
-    max-width: 700px;
+    margin-left: -330px;
  }
  .icon {
     max-width: 32px;
@@ -22,10 +15,11 @@
     max-width: 32px;
  }
  #computer-section {
-    padding-bottom: 300px;
+    padding: 150px 0px 300px;
  }
  #computer-text {
    position: relative;
-   margin-left: 100px;
-   padding-left: 200px;
+   margin-left: 300px;
+   padding-left: 300px;
+   max-width: 640px;
  }
