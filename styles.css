@@ -54,6 +54,7 @@
    margin-left: 480px;
    padding-left: 300px;
    max-width: 640px; 
+   text-align: start;
  }
  #devices-image {
    max-width: 1020px;
@@ -64,6 +65,52 @@
  footer {
    background-color: hsl(0, 0%, 95%);
  }
+ #myfooter {
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding: 20px 40px 20px;
+ }
  ul {
    list-style-type: none;
+   column-count: 3;
+   text-align: start;
+ }
+ li {
+   padding: 0px 50px;
+ }
+ @media (max-width: 600px) {
+   #computer-image {
+      max-width: 820px;
+      position: relative;
+      margin-left: 0px;
+   }
+    #computer-section {
+    padding: 0px;
+ }
+  #computer-text {
+   position: relative;
+   margin: 40px;
+   padding: 0px;
+   text-align: center;
+ }
+  #myfooter {
+   display: flex;
+   flex-direction: column;
+ }
+ ul {
+   column-count: 1;
+   text-align: center;
+   padding-right: 25px;
+ }
+ li, #bottom-logo {
+   padding: 10px 0px;
+ }
+  .green-btn, .blue-btn {
+      margin: 10px 0px 10px;
+ }
+ #bottom-icons > img {
+   margin: 5px 10px;
+ }
  }
